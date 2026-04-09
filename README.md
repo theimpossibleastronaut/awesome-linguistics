@@ -35,6 +35,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [textblob-de](https://github.com/markuskiller/textblob-de) - Nice alternative for spacy (see above).
 * [tyo](https://github.com/mongsvo/tyo) - A utility for finding Typo-Bridges.
 * [UralicNLP](https://github.com/mikahama/uralicNLP) - An open source Python library for processing morphologically rich and, for the most part, endangered Uralic languages. It can do morphological analysis, generation, lemmatization, disambiguation and lexical lookup for a great many Uralic languages.
+* [Word Orb](https://wordorb.ai) - Open vocabulary intelligence API with 162K English headwords (IPA, etymology, part of speech) and 601K cross-language translation pairs across 47 languages. [OpenAPI 3.1 spec](https://wordorb.ai/.well-known/openapi.json). CC-BY-4.0 data; free anonymous tier (50 lookups/day) with no signup.
 
 ### Algorithms
 * [Stemming algorithms for various European languages](http://snowball.tartarus.org/texts/stemmersoverview.html) - Various stemming algorithms from snowball.
@@ -54,6 +55,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [Falko](https://www.linguistik.hu-berlin.de/de/institut/professuren/korpuslinguistik/forschung/falko)
 * [Litkey](https://www.linguistics.ruhr-uni-bochum.de/litkeycorpus/)
 * [OpinionSpam](https://github.com/hdaSprachtechnologie/OpinionSpam)
+* [Word Orb multilingual translation corpus](https://wordorb.ai) - 601K cross-language translation pairs across 47 languages, with IPA pronunciation for 162K English headwords. CC-BY-4.0 licensed; available via [REST API](https://wordorb.ai/.well-known/openapi.json) or bulk download.
 
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
